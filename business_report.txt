@@ -1,0 +1,87 @@
+========================================================================
+  MARKET BASKET ANALYSIS — BUSINESS INTELLIGENCE REPORT
+========================================================================
+
+── EXECUTIVE SUMMARY ──────────────────────────────────────────────
+  Total Transactions Analyzed : 6,000
+  Unique Products             : 58
+  Average Basket Size         : 3.72 items
+  Average Basket Value        : $31.52
+  Total Revenue               : $189,143.84
+  Best-Selling Product        : Whole Milk (932 purchases)
+  Association Rules Generated : 157
+
+── TOP 15 ASSOCIATION RULES (by Lift) ──────────────────────────────
+  Cheddar Cheese, Crackers             →  Wine                       lift=10.96  conf=0.77  sup=0.021
+  Wine                                 →  Cheddar Cheese, Crackers   lift=10.96  conf=0.30  sup=0.021
+  Cookies                              →  Chocolate, Ice Cream       lift=10.85  conf=0.31  sup=0.022
+  Chocolate, Ice Cream                 →  Cookies                    lift=10.85  conf=0.77  sup=0.022
+  Ice Cream                            →  Chocolate, Cookies         lift=10.51  conf=0.31  sup=0.022
+  Chocolate, Cookies                   →  Ice Cream                  lift=10.51  conf=0.76  sup=0.022
+  Cookies, Ice Cream                   →  Chocolate                  lift=10.49  conf=0.69  sup=0.022
+  Chocolate                            →  Cookies, Ice Cream         lift=10.49  conf=0.34  sup=0.022
+  Cheddar Cheese                       →  Crackers, Wine             lift=10.43  conf=0.31  sup=0.021
+  Crackers, Wine                       →  Cheddar Cheese             lift=10.43  conf=0.71  sup=0.021
+  Butter, Sugar                        →  Flour                      lift=10.17  conf=0.69  sup=0.021
+  Flour                                →  Butter, Sugar              lift=10.17  conf=0.31  sup=0.021
+  Butter, Flour                        →  Sugar                      lift=7.64  conf=0.73  sup=0.021
+  Sugar                                →  Butter, Flour              lift=7.64  conf=0.22  sup=0.021
+  Crackers                             →  Cheddar Cheese, Wine       lift=7.28  conf=0.23  sup=0.021
+
+── CROSS-SELLING OPPORTUNITIES ─────────────────────────────────────
+  Customers buying 'Wine' should also be offered 'Cheddar Cheese, Crackers' (lift: 10.96).
+  Customers buying 'Cookies' should also be offered 'Chocolate, Ice Cream' (lift: 10.85).
+  Customers buying 'Ice Cream' should also be offered 'Chocolate, Cookies' (lift: 10.51).
+  Customers buying 'Chocolate' should also be offered 'Cookies, Ice Cream' (lift: 10.49).
+  Customers buying 'Cheddar Cheese' should also be offered 'Crackers, Wine' (lift: 10.43).
+  Customers buying 'Flour' should also be offered 'Butter, Sugar' (lift: 10.17).
+  Customers buying 'Sugar' should also be offered 'Butter, Flour' (lift: 7.64).
+  Customers buying 'Crackers' should also be offered 'Cheddar Cheese, Wine' (lift: 7.28).
+  Customers buying 'Jam' should also be offered 'White Bread, Whole Milk' (lift: 7.26).
+  Customers buying 'Wine' should also be offered 'Cheddar Cheese' (lift: 6.56).
+
+── BUNDLE RECOMMENDATIONS ──────────────────────────────────────────
+  Bundle: Wine + Cheddar Cheese, Crackers                          lift=10.96
+  Bundle: Cookies + Chocolate, Ice Cream                           lift=10.85
+  Bundle: Ice Cream + Chocolate, Cookies                           lift=10.51
+  Bundle: Chocolate + Cookies, Ice Cream                           lift=10.49
+  Bundle: Cheddar Cheese + Crackers, Wine                          lift=10.43
+  Bundle: Flour + Butter, Sugar                                    lift=10.17
+  Bundle: Sugar + Butter, Flour                                    lift=7.64
+  Bundle: Crackers + Cheddar Cheese, Wine                          lift=7.28
+
+── SHELF PLACEMENT RECOMMENDATIONS ────────────────────────────────
+  1. Place high-lift pairs in adjacent aisles or shelf sections.
+  2. Co-locate Dairy and Bakery products — strong co-purchase signal.
+  3. Position complementary snack items (Chips, Beer, Popcorn) together.
+  4. Bundle Coffee + Whole Milk + Croissants as a 'Morning Essentials' endcap.
+
+── PROMOTIONAL STRATEGIES ──────────────────────────────────────────
+  • Run 'Buy Bread, Get 20% off Butter + Jam' promotions.
+  • Create a 'Pasta Night' bundle: Pasta + Canned Tomatoes + Olive Oil.
+  • Offer a 'Baking Kit' basket: Flour + Sugar + Butter + Whole Milk.
+  • Target Beer/Chips buyers with frozen pizza coupons on Friday evenings.
+  • Healthy-eating bundle: Salmon + Spinach + Avocados + Olive Oil.
+
+── SEASONAL INSIGHTS ───────────────────────────────────────────────
+  • Transaction volume peaks in November–December (+40% vs January).
+  • Holiday baking ingredients (Flour, Sugar, Butter) spike in Q4.
+  • Healthy-eating baskets increase in January/February.
+  • Beer + Snack bundles peak in summer months.
+
+── REVENUE OPTIMISATION ────────────────────────────────────────────
+  • High-lift rules (lift ≥ 2.0) represent premium upsell opportunities.
+  • Average transaction value is $31.52; targeted bundles could
+    increase this by an estimated 12–18% based on association strength.
+  • Loyalty program: reward customers who complete high-lift bundles.
+
+── FUTURE IMPROVEMENTS ─────────────────────────────────────────────
+  1. Integrate real-time POS data for live rule updates.
+  2. Add customer demographic segmentation to personalise rules.
+  3. Use collaborative filtering to complement association rules.
+  4. A/B test shelf placement changes driven by top associations.
+  5. Deploy recommendation API to e-commerce checkout page.
+
+========================================================================
+  END OF REPORT
+========================================================================

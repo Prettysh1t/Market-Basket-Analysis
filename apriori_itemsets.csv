@@ -1,0 +1,133 @@
+support,itemsets,length
+0.036,frozenset({'Apple Juice'}),1
+0.034833333333333334,frozenset({'Apples'}),1
+0.060333333333333336,frozenset({'Avocados'}),1
+0.06616666666666667,frozenset({'Bacon'}),1
+0.034666666666666665,frozenset({'Bagels'}),1
+0.065,frozenset({'Bananas'}),1
+0.09716666666666667,frozenset({'Beer'}),1
+0.06233333333333333,frozenset({'Broccoli'}),1
+0.129,frozenset({'Butter'}),1
+0.06333333333333334,frozenset({'Canned Tomatoes'}),1
+0.064,frozenset({'Carrots'}),1
+0.03383333333333333,frozenset({'Cereal'}),1
+0.068,frozenset({'Cheddar Cheese'}),1
+0.09816666666666667,frozenset({'Chicken Breast'}),1
+0.09816666666666667,frozenset({'Chips'}),1
+0.0655,frozenset({'Chocolate'}),1
+0.06383333333333334,frozenset({'Coffee'}),1
+0.071,frozenset({'Cookies'}),1
+0.09333333333333334,frozenset({'Crackers'}),1
+0.03916666666666667,frozenset({'Cream Cheese'}),1
+0.06216666666666667,frozenset({'Croissants'}),1
+0.0375,frozenset({'English Muffins'}),1
+0.06733333333333333,frozenset({'Flour'}),1
+0.06383333333333334,frozenset({'Frozen Pizza'}),1
+0.03783333333333333,frozenset({'Frozen Vegetables'}),1
+0.03133333333333333,frozenset({'Granola Bars'}),1
+0.061,frozenset({'Ground Beef'}),1
+0.03666666666666667,frozenset({'Heavy Cream'}),1
+0.10816666666666666,frozenset({'Honey'}),1
+0.072,frozenset({'Ice Cream'}),1
+0.09583333333333334,frozenset({'Jam'}),1
+0.062,frozenset({'Lettuce'}),1
+0.03766666666666667,frozenset({'Muffins'}),1
+0.063,frozenset({'Oatmeal'}),1
+0.12066666666666667,frozenset({'Olive Oil'}),1
+0.035333333333333335,frozenset({'Onions'}),1
+0.06383333333333334,frozenset({'Orange Juice'}),1
+0.06483333333333334,frozenset({'Pasta'}),1
+0.06666666666666667,frozenset({'Peanut Butter'}),1
+0.06516666666666666,frozenset({'Popcorn'}),1
+0.036,frozenset({'Pork Chops'}),1
+0.06316666666666666,frozenset({'Rice'}),1
+0.06233333333333333,frozenset({'Salmon'}),1
+0.035833333333333335,frozenset({'Skim Milk'}),1
+0.03816666666666667,frozenset({'Sour Cream'}),1
+0.03716666666666667,frozenset({'Sourdough Bread'}),1
+0.039,frozenset({'Sparkling Water'}),1
+0.05683333333333333,frozenset({'Spinach'}),1
+0.033,frozenset({'Strawberries'}),1
+0.0955,frozenset({'Sugar'}),1
+0.077,frozenset({'Tea'}),1
+0.0685,frozenset({'Tomatoes'}),1
+0.036333333333333336,frozenset({'Turkey'}),1
+0.1205,frozenset({'White Bread'}),1
+0.15533333333333332,frozenset({'Whole Milk'}),1
+0.0365,frozenset({'Whole Wheat Bread'}),1
+0.06983333333333333,frozenset({'Wine'}),1
+0.06183333333333333,frozenset({'Yogurt'}),1
+0.024333333333333332,"frozenset({'Olive Oil', 'Avocados'})",2
+0.024166666666666666,"frozenset({'Salmon', 'Avocados'})",2
+0.0215,"frozenset({'Spinach', 'Avocados'})",2
+0.027333333333333334,"frozenset({'Bacon', 'Butter'})",2
+0.024666666666666667,"frozenset({'Bacon', 'Orange Juice'})",2
+0.0255,"frozenset({'Bacon', 'White Bread'})",2
+0.024666666666666667,"frozenset({'Bananas', 'Honey'})",2
+0.0245,"frozenset({'Bananas', 'Oatmeal'})",2
+0.024,"frozenset({'Bananas', 'Yogurt'})",2
+0.0515,"frozenset({'Chips', 'Beer'})",2
+0.025333333333333333,"frozenset({'Crackers', 'Beer'})",2
+0.027833333333333335,"frozenset({'Frozen Pizza', 'Beer'})",2
+0.027333333333333334,"frozenset({'Popcorn', 'Beer'})",2
+0.021166666666666667,"frozenset({'Carrots', 'Broccoli'})",2
+0.0225,"frozenset({'Chicken Breast', 'Broccoli'})",2
+0.020166666666666666,"frozenset({'Rice', 'Broccoli'})",2
+0.028333333333333332,"frozenset({'Butter', 'Flour'})",2
+0.026833333333333334,"frozenset({'Butter', 'Jam'})",2
+0.025833333333333333,"frozenset({'Butter', 'Orange Juice'})",2
+0.030166666666666668,"frozenset({'Butter', 'Sugar'})",2
+0.04583333333333333,"frozenset({'Butter', 'White Bread'})",2
+0.052333333333333336,"frozenset({'Butter', 'Whole Milk'})",2
+0.024166666666666666,"frozenset({'Ground Beef', 'Canned Tomatoes'})",2
+0.0255,"frozenset({'Olive Oil', 'Canned Tomatoes'})",2
+0.023666666666666666,"frozenset({'Canned Tomatoes', 'Pasta'})",2
+0.02266666666666667,"frozenset({'Chicken Breast', 'Carrots'})",2
+0.022333333333333334,"frozenset({'Rice', 'Carrots'})",2
+0.027666666666666666,"frozenset({'Cheddar Cheese', 'Crackers'})",2
+0.031166666666666665,"frozenset({'Wine', 'Cheddar Cheese'})",2
+0.024833333333333332,"frozenset({'Chicken Breast', 'Lettuce'})",2
+0.027666666666666666,"frozenset({'Chicken Breast', 'Olive Oil'})",2
+0.02266666666666667,"frozenset({'Chicken Breast', 'Rice'})",2
+0.025833333333333333,"frozenset({'Chicken Breast', 'Tomatoes'})",2
+0.026,"frozenset({'Chips', 'Crackers'})",2
+0.027333333333333334,"frozenset({'Chips', 'Frozen Pizza'})",2
+0.024166666666666666,"frozenset({'Chips', 'Popcorn'})",2
+0.0295,"frozenset({'Chocolate', 'Cookies'})",2
+0.029,"frozenset({'Chocolate', 'Ice Cream'})",2
+0.025333333333333333,"frozenset({'Croissants', 'Coffee'})",2
+0.026,"frozenset({'Coffee', 'Sugar'})",2
+0.0265,"frozenset({'Coffee', 'Whole Milk'})",2
+0.0325,"frozenset({'Ice Cream', 'Cookies'})",2
+0.024166666666666666,"frozenset({'Crackers', 'Popcorn'})",2
+0.029833333333333333,"frozenset({'Wine', 'Crackers'})",2
+0.025833333333333333,"frozenset({'Croissants', 'Sugar'})",2
+0.023333333333333334,"frozenset({'Croissants', 'Whole Milk'})",2
+0.0265,"frozenset({'Sugar', 'Flour'})",2
+0.025333333333333333,"frozenset({'Whole Milk', 'Flour'})",2
+0.024,"frozenset({'Ground Beef', 'Olive Oil'})",2
+0.0235,"frozenset({'Ground Beef', 'Pasta'})",2
+0.026,"frozenset({'Honey', 'Oatmeal'})",2
+0.043166666666666666,"frozenset({'Honey', 'Tea'})",2
+0.0245,"frozenset({'Honey', 'Yogurt'})",2
+0.026166666666666668,"frozenset({'Peanut Butter', 'Jam'})",2
+0.04766666666666667,"frozenset({'White Bread', 'Jam'})",2
+0.050333333333333334,"frozenset({'Jam', 'Whole Milk'})",2
+0.0255,"frozenset({'Lettuce', 'Olive Oil'})",2
+0.0245,"frozenset({'Tomatoes', 'Lettuce'})",2
+0.024,"frozenset({'Oatmeal', 'Yogurt'})",2
+0.024833333333333332,"frozenset({'Olive Oil', 'Pasta'})",2
+0.021833333333333333,"frozenset({'Salmon', 'Olive Oil'})",2
+0.021833333333333333,"frozenset({'Spinach', 'Olive Oil'})",2
+0.0275,"frozenset({'Tomatoes', 'Olive Oil'})",2
+0.023333333333333334,"frozenset({'Orange Juice', 'White Bread'})",2
+0.024666666666666667,"frozenset({'White Bread', 'Peanut Butter'})",2
+0.02666666666666667,"frozenset({'Peanut Butter', 'Whole Milk'})",2
+0.022333333333333334,"frozenset({'Spinach', 'Salmon'})",2
+0.048666666666666664,"frozenset({'Sugar', 'Whole Milk'})",2
+0.051,"frozenset({'White Bread', 'Whole Milk'})",2
+0.020666666666666667,"frozenset({'Butter', 'Sugar', 'Flour'})",3
+0.021166666666666667,"frozenset({'Butter', 'Sugar', 'Whole Milk'})",3
+0.021166666666666667,"frozenset({'Wine', 'Cheddar Cheese', 'Crackers'})",3
+0.022333333333333334,"frozenset({'Ice Cream', 'Chocolate', 'Cookies'})",3
+0.0355,"frozenset({'White Bread', 'Jam', 'Whole Milk'})",3
